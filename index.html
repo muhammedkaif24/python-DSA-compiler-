@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python DSA Compiler</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">DSA COMPILER</div>
+        <div class="right-menu">
+            <button id="runBtn" class="run-btn">Run ▶</button>
+        </div>
+    </header>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h2>DSA Topics</h2>
+            <ul>
+                <li>Arrays</li>
+                <li>Strings</li>
+                <li>Stacks</li>
+                <li>Queues</li>
+                <li>Linked List</li>
+                <li>Trees</li>
+                <li>Graphs</li>
+                <li>Dynamic Programming</li>
+                <li>Backtracking</li>
+            </ul>
+        </aside>
+
+        <!-- MAIN EDITOR + OUTPUT -->
+        <main class="main-area">
+
+            <div class="editor-container">
+                <h3>Editor</h3>
+                <div id="editor" class="editor-box"></div>
+            </div>
+
+            <div class="output-container">
+                <h3>Output</h3>
+                <pre id="output">Click RUN to execute code...</pre>
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- MONACO EDITOR -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.44.0/min/vs/loader.min.js"></script>
+
+    <script src="editor.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
